@@ -1,28 +1,28 @@
 class Fuigo < Formula
   desc "Terminal-based AI coding assistant"
   homepage "https://github.com/FerroxLabs/fuigo"
-  version "1.0.55"
+  version "1.0.56"
   license "Apache-2.0"
 
   on_macos do
     on_intel do
-      url "https://github.com/FerroxLabs/fuigo/releases/download/v1.0.55/fuigo-1.0.55-macos-x86_64", using: :nounzip
-      sha256 "ca39dc8b27ab1d95e50a1ac8f58b7c26d304e963153d15f5d6fbc05849ce9f7a"
+      url "https://github.com/FerroxLabs/fuigo/releases/download/v1.0.56/fuigo-1.0.56-macos-x86_64", using: :nounzip
+      sha256 "436995c46e6819659187094acad8c17c960707ae2ab885ae567473f3458720c3"
     end
     on_arm do
-      url "https://github.com/FerroxLabs/fuigo/releases/download/v1.0.55/fuigo-1.0.55-macos-aarch64", using: :nounzip
-      sha256 "9753d0323dc78d47f10448927bdc9b8f93cd395ec3d45c44f34b029f517fc57c"
+      url "https://github.com/FerroxLabs/fuigo/releases/download/v1.0.56/fuigo-1.0.56-macos-aarch64", using: :nounzip
+      sha256 "8944782cd274f2ff8b4f16f857d3066793d2752fcb9b3735200bd9a2e86b5a7c"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/FerroxLabs/fuigo/releases/download/v1.0.55/fuigo-1.0.55-linux-x86_64", using: :nounzip
-      sha256 "3c712adab6e28b1ec69364794a06854321538907ca67d3161346298088c61021"
+      url "https://github.com/FerroxLabs/fuigo/releases/download/v1.0.56/fuigo-1.0.56-linux-x86_64", using: :nounzip
+      sha256 "19384d31cb70fed5e6a9e5595e099d628f7f206be6344ef9f04659beb39d707b"
     end
     on_arm do
-      url "https://github.com/FerroxLabs/fuigo/releases/download/v1.0.55/fuigo-1.0.55-linux-aarch64", using: :nounzip
-      sha256 "6aa196c3006dd0c532a8f7e76b199449e630c2d0dd7e3b0f39d7f08a1763c404"
+      url "https://github.com/FerroxLabs/fuigo/releases/download/v1.0.56/fuigo-1.0.56-linux-aarch64", using: :nounzip
+      sha256 "b8622dd2963c285fa2ba215e7028967760121d561dbaf12d90e04debbfd60a8c"
     end
   end
 
